@@ -1,0 +1,8 @@
+applications:
+  - name: cobalt-studio
+    memory: 64M
+    disk_quota: 64M
+    buildpacks:
+      - staticfile_buildpack
+    command: "$HOME/boot.sh"
+    path: .
